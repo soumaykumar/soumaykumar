@@ -55,15 +55,7 @@ I enjoy developing practical applications, understanding how things work behind 
 
 #### 🎬 1. Book My Ticket – Movie Ticket Booking System
 
-A full-stack movie ticket booking application developed using the MERN stack.
-
-**Key Features:**
-- User registration and authentication
-- JWT-based authentication
-- Movie ticket booking functionality
-- Unique ticket ID generation
-- Booking history management
-- Responsive user interface
+A MERN-based movie ticket booking application with JWT authentication, ticket booking and booking history.
 
 **Tech Stack:** MongoDB · Express.js · React.js · Node.js · Bootstrap
 
@@ -73,20 +65,11 @@ A full-stack movie ticket booking application developed using the MERN stack.
 
 #### 🍽️ 2. Campus Crave – Canteen Management System
 
-A full-stack canteen management application being developed as part of my CDAC project. It aims to simplify campus food ordering through a digital platform for students and canteen administrators.
+A full-stack campus canteen application for digital food ordering, online payments and admin management.
 
-**Planned Features:**
-- Student registration and login
-- Digital food menu with search functionality
-- Shopping cart and order placement
-- Online payment integration
-- Dedicated admin dashboard
-- Menu and order management
-- Counter-based order pickup
+**Tech Stack:** React.js · Java · Spring Boot · MySQL · Tailwind CSS
 
-**Tech Stack:** React.js · Java · Spring Boot · MySQL · REST APIs · Tailwind CSS
-
-**Project Status:** In Development
+**Status:** In Development
 
 ---
 
@@ -106,10 +89,9 @@ A full-stack canteen management application being developed as part of my CDAC p
 <p align="left">
   <a href="https://github.com/soumaykumar" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/soumay-kumar-94182533a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+ <a href="https://www.linkedin.com/in/soumaykumar248/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 </p>
 
 ---
