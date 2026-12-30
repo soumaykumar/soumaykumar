@@ -1,106 +1,119 @@
-<h1 align="center">Hi 👋, I'm Soumay Kumar</h1>
-<h3 align="center">B.Tech CSE Graduate | CDAC PGCP-AC Student | Aspiring Software Developer</h3>
+# Hi, I'm Soumay Kumar 👋
 
-<h3 align="left">👨‍💻 About Me:</h3>
+### Software Developer | B.Tech CSE Graduate | CDAC PGCP-AC
 
-<p align="left">
-🎓 B.Tech in Computer Science & Engineering (2024)<br>
-🏫 Currently pursuing <b>PGCP-AC at C-DAC, Noida</b><br>
-💻 Interested in Software Development and Full Stack Development<br>
-🌱 Currently learning Java, C++, SQL, DBMS, DSA and Web Development<br>
-🔨 Building projects to improve my practical development skills<br>
-🎯 Aspiring to become a Software / Full Stack Developer
+I am a Computer Science graduate currently pursuing **PGCP-AC at C-DAC, Noida**, with an interest in Java development, backend engineering and full-stack web development.
+
+I enjoy developing practical applications, understanding how things work behind the scenes and strengthening my programming skills through hands-on projects.
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 B.Tech in Computer Science & Engineering (2024)
+- 🏫 Pursuing PGCP-AC at C-DAC, Noida
+- 💻 Interested in Java Backend and Full Stack Development
+- 🌱 Exploring Spring Boot, REST APIs and modern web technologies
+- 🧩 Building applications with a focus on functionality and clean implementation
+- 🎯 Working towards a career in software development
+
+---
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,cpp,c" />
 </p>
 
-<h3 align="left">📚 Currently Learning:</h3>
+**Web Development**
 
-<p align="left">
-Java • C++ • SQL • DBMS • DSA • HTML • CSS • JavaScript • React.js • Node.js
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,bootstrap" />
 </p>
 
-<h3 align="left">🛠️ Languages and Tools:</h3>
+**Database & Tools**
 
-<p align="left">
-
-<a href="https://www.java.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-</a>
-
-<a href="https://isocpp.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-</a>
-
-<a href="https://www.cprogramming.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-</a>
-
-<a href="https://www.mysql.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-</a>
-
-<a href="https://www.mongodb.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/>
-</a>
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-</a>
-
-<a href="https://react.dev/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-</a>
-
-<a href="https://nodejs.org/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
-</a>
-
-<a href="https://expressjs.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/>
-</a>
-
-<a href="https://getbootstrap.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-</a>
-
-<a href="https://git-scm.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
-</a>
-
-<a href="https://github.com/" target="_blank">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40"/>
-</a>
-
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode" />
 </p>
 
-<h3 align="left">🚀 Projects:</h3>
+**Core Concepts**
+
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- SQL and Relational Databases
+- Spring Boot and Spring MVC
+- RESTful Web Services
+- CRUD Operations
+
+---
+
+### 🚀 Featured Projects
+
+#### 🎬 1. Book My Ticket – Movie Ticket Booking System
+
+A full-stack movie ticket booking application developed using the MERN stack.
+
+**Key Features:**
+- User registration and authentication
+- JWT-based authentication
+- Movie ticket booking functionality
+- Unique ticket ID generation
+- Booking history management
+- Responsive user interface
+
+**Tech Stack:** MongoDB · Express.js · React.js · Node.js · Bootstrap
+
+🔗 [Live Application](https://book-my-ticket.vercel.app/)
+
+---
+
+#### 🍽️ 2. Campus Crave – Canteen Management System
+
+A full-stack canteen management application being developed as part of my CDAC project. It aims to simplify campus food ordering through a digital platform for students and canteen administrators.
+
+**Planned Features:**
+- Student registration and login
+- Digital food menu with search functionality
+- Shopping cart and order placement
+- Online payment integration
+- Dedicated admin dashboard
+- Menu and order management
+- Counter-based order pickup
+
+**Tech Stack:** React.js · Java · Spring Boot · MySQL · REST APIs · Tailwind CSS
+
+**Project Status:** In Development
+
+---
+
+### 📚 Currently Exploring
+
+- Advanced Java and Object-Oriented Programming
+- Spring Boot and Spring MVC
+- REST API development
+- SQL and Database Management
+- Data Structures and Algorithms
+- Full Stack Application Development
+
+---
+
+### 🤝 Connect With Me
 
 <p align="left">
-🎬 <b>Movie Ticket Booking System</b> – Full Stack MERN application with user authentication, JWT, ticket booking and booking history.
+  <a href="https://github.com/soumaykumar" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/soumay-kumar-94182533a/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
 
-<p align="left">
-<b>Technologies:</b> MongoDB • Express.js • React.js • Node.js • Bootstrap
+---
+
+<p align="center">
+  <i>Focused on learning, building and growing as a software developer.</i>
 </p>
-
-<h3 align="left">📫 Connect with me:</h3>
-
-<p align="left">
-<a href="https://github.com/soumaykumar" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="linkedin.com/in/soumay-kumar-94182533a" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-</p>
-
-<h3 align="center">✨ Learning • Building • Improving ✨</h3>
-
